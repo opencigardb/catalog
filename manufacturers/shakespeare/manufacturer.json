@@ -1,0 +1,6 @@
+{
+  "id": "65S7GE6179M75BP1Q0GZYP01ST",
+  "canonical_name": "Shakespeare",
+  "status": "UNKNOWN",
+  "notes": "Auto-derived from a cigar-name prefix heuristic during the initial catalog migration (2026-07). Manufacturer/brand distinction, legal name, and operational status are not yet independently verified — see RFC-0003, OCP-0001."
+}

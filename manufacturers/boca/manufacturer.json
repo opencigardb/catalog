@@ -1,0 +1,6 @@
+{
+  "id": "2ZMKRYD8TQHP7DD9K16GB072V6",
+  "canonical_name": "Boca",
+  "status": "UNKNOWN",
+  "notes": "Auto-derived from a cigar-name prefix heuristic during the initial catalog migration (2026-07). Manufacturer/brand distinction, legal name, and operational status are not yet independently verified — see RFC-0003, OCP-0001."
+}

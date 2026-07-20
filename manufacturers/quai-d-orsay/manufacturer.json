@@ -1,0 +1,6 @@
+{
+  "id": "1G8AS1JQ4FR4EZ2T3HWT8G1J25",
+  "canonical_name": "Quai d'Orsay",
+  "status": "UNKNOWN",
+  "notes": "Auto-derived from a cigar-name prefix heuristic during the initial catalog migration (2026-07). Manufacturer/brand distinction, legal name, and operational status are not yet independently verified — see RFC-0003, OCP-0001."
+}

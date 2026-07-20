@@ -1,0 +1,6 @@
+{
+  "id": "5FX78F1XXFN22REYYSV8CT58QZ",
+  "canonical_name": "Acme Cigar Company",
+  "status": "UNKNOWN",
+  "notes": "Auto-derived from a cigar-name prefix heuristic during the initial catalog migration (2026-07). Manufacturer/brand distinction, legal name, and operational status are not yet independently verified — see RFC-0003, OCP-0001."
+}

@@ -1,0 +1,6 @@
+{
+  "id": "46MKNQ3858HFM1CNJS3WY9A787",
+  "canonical_name": "Alameda",
+  "status": "UNKNOWN",
+  "notes": "Auto-derived from a cigar-name prefix heuristic during the initial catalog migration (2026-07). Manufacturer/brand distinction, legal name, and operational status are not yet independently verified — see RFC-0003, OCP-0001."
+}

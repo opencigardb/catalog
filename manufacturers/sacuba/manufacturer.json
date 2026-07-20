@@ -1,0 +1,6 @@
+{
+  "id": "11MW258F1KT03KKJZ8BNC2HNY5",
+  "canonical_name": "SACUBA",
+  "status": "UNKNOWN",
+  "notes": "Auto-derived from a cigar-name prefix heuristic during the initial catalog migration (2026-07). Manufacturer/brand distinction, legal name, and operational status are not yet independently verified — see RFC-0003, OCP-0001."
+}

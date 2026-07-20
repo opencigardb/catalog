@@ -1,0 +1,6 @@
+{
+  "id": "35G8RRC0M1GYHYQEY3C6NV290G",
+  "canonical_name": "Bill",
+  "status": "UNKNOWN",
+  "notes": "Auto-derived from a cigar-name prefix heuristic during the initial catalog migration (2026-07). Manufacturer/brand distinction, legal name, and operational status are not yet independently verified — see RFC-0003, OCP-0001."
+}
